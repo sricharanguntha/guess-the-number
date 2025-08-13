@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to right,wheat, #00f2fe);
+    color: rgb(27, 184, 132);
+    font-style: italic;
+    margin: 0;
+    padding: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+#start-screen, #game-screen, #result-screen {
+    margin-top: 100px;
+}
+
+input, button {
+    padding: 10px;
+    font-size: 16px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: #49cc49;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background:rgb(79, 217, 79);
+}
+
+#feedback {
+    font-size: 18px;
+    margin-top: 15px;
+}
